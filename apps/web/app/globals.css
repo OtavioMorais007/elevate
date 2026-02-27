@@ -1,6 +1,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --font-main: var(--font-jetbrains);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -19,6 +20,7 @@ body {
 body {
   color: var(--foreground);
   background: var(--background);
+  font-family: var(--font-main);
 }
 
 * {
